@@ -12,3 +12,4 @@ dataroom/.index*
 nginx/certs/
 .DS_Store
 logs/
+tmp/
